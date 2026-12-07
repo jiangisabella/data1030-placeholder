@@ -1,0 +1,5 @@
+,model,CV mean,CV std,test mean,test std,std below baseline
+logreg,logistic regression,0.563,0.0039,0.568,0.0118,3.3147
+knn,KNN,0.579,0.003,0.5838,0.0068,3.4468
+rf,random forest,0.5503,0.0024,0.557,0.0082,6.1034
+xgb,XGBoost,0.5441,0.0026,0.5517,0.0082,6.7401
